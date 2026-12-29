@@ -1,0 +1,8 @@
+[package]
+name = "log-summary"
+version = "1.0.0"
+edition = "2021"
+description = "Count log levels and find the most repeated errors in a log file"
+publish = false
+
+[dependencies]
